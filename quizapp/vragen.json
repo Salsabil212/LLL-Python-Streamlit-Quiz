@@ -1,0 +1,32 @@
+{
+  "Wiskunde": [
+    {"vraag": "Wat is 6 + 7?", "antwoord": "13"},
+    {"vraag": "Wat is 9 x 3?", "antwoord": "27"},
+    {"vraag": "Wat is 100 / 4?", "antwoord": "25"},
+    {"vraag": "Wat is de wortel van 81?", "antwoord": "9"},
+    {"vraag": "Wat is 15 - 8?", "antwoord": "7"},
+    {"vraag": "Wat is 2 tot de macht 5?", "antwoord": "32"},
+    {"vraag": "Hoeveel is 12 x 12?", "antwoord": "144"},
+    {"vraag": "Wat is 50% van 200?", "antwoord": "100"}
+  ],
+  "Geschiedenis": [
+    {"vraag": "In welk jaar begon WOI?", "antwoord": "1914"},
+    {"vraag": "Wie was de eerste president van de VS?", "antwoord": "washington"},
+    {"vraag": "In welk jaar viel de Berlijnse Muur?", "antwoord": "1989"},
+    {"vraag": "Welk rijk bouwde het Colosseum?", "antwoord": "romeinse rijk"},
+    {"vraag": "In welk jaar werd Belgie onafhankelijk?", "antwoord": "1830"},
+    {"vraag": "Wie schilderde de Mona Lisa?", "antwoord": "da vinci"},
+    {"vraag": "In welke eeuw leefde Napoleon?", "antwoord": "19e eeuw"},
+    {"vraag": "Welke stad was de hoofdstad van het Byzantijnse Rijk?", "antwoord": "constantinopel"}
+  ],
+  "Informatica": [
+    {"vraag": "Wat betekent CPU?", "antwoord": "central processing unit"},
+    {"vraag": "Welke taal gebruiken we in dit project?", "antwoord": "python"},
+    {"vraag": "Wat is het bestandsformaat voor onze vragenbank?", "antwoord": "json"},
+    {"vraag": "Wat doet een for-lus?", "antwoord": "herhalen"},
+    {"vraag": "Hoe begin je een commentaarregel in Python?", "antwoord": "#"},
+    {"vraag": "Wat gebruik je om gebruikersinvoer te lezen?", "antwoord": "input"},
+    {"vraag": "Welk framework gaan we later gebruiken voor de interface?", "antwoord": "streamlit"},
+    {"vraag": "Wat is een dictionary in Python?", "antwoord": "sleutel-waarde structuur"}
+  ]
+}
