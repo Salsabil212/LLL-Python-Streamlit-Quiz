@@ -1,3 +1,13 @@
 __pycache__/
 *.pyc
 .venv/
+
+# Persoonlijke administratieve documenten - niet in publieke repo
+*.pdf
+*.docx
+*.xlsx
+Actie plan sjabloon toledo/
+alle documenten/
+chat gpt tp claude transfer/
+herwerkte aanvraag/
+ppt introductie lvl/
